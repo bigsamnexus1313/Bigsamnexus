@@ -1,0 +1,774 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Bigsam Nexus - Premium digital marketing agency helping businesses turn clicks into paying customers through strategic advertising, funnel building, and lead generation.">
+    <link rel="icon" href="assets/logo.webp" type="image/webp">
+    <title>Bigsam Nexus | Turn Clicks Into Paying Customers</title>
+    
+    <!-- Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&family=Playfair+Display:wght@700;800;900&display=swap" rel="stylesheet">
+    
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    
+    <!-- AOS Animation Library -->
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    
+    <script>
+        if (typeof tailwind !== "undefined") tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        gold: {
+                            400: '#D4AF37',
+                            500: '#C5A028',
+                            600: '#B08D20',
+                        },
+                        navy: {
+                            800: '#0F172A',
+                            900: '#020617',
+                            950: '#01040F',
+                        }
+                    },
+                    fontFamily: {
+                        sans: ['Inter', 'sans-serif'],
+                        serif: ['Playfair Display', 'serif'],
+                    }
+                }
+            }
+        }
+    </script>
+    
+    <link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body class="bg-navy-950 text-white antialiased">
+
+    <!-- Navigation -->
+    <nav id="navbar" class="fixed w-full z-50 transition-all duration-300 py-4">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex justify-between items-center">
+                <!-- Logo -->
+                <a href="#" class="flex items-center space-x-2 group">
+                    <img src="assets/logo.webp" alt="BigSam Nexus" class="h-14 w-14 rounded-lg object-contain transition-transform group-hover:scale-105">
+                </a>
+
+                <!-- Desktop Menu -->
+                <div class="hidden md:flex items-center space-x-8">
+                    <a href="#about" class="text-gray-300 hover:text-gold-400 transition-colors text-sm font-medium">About</a>
+                    <a href="#services" class="text-gray-300 hover:text-gold-400 transition-colors text-sm font-medium">Services</a>
+                    <a href="#booking" class="text-gray-300 hover:text-gold-400 transition-colors text-sm font-medium">Book Consultation</a>
+                    <a href="#booking" class="text-gray-300 hover:text-gold-400 transition-colors text-sm font-medium">Free Audit</a>
+                    <a href="#contact" class="btn-primary px-6 py-2.5 rounded-full text-navy-900 font-semibold text-sm">Get Started</a>
+                </div>
+
+                <!-- Mobile Menu Button -->
+                <button id="mobile-menu-btn" class="md:hidden text-white focus:outline-none">
+                    <i class="fas fa-bars text-2xl"></i>
+                </button>
+            </div>
+        </div>
+
+        <!-- Mobile Menu -->
+        <div id="mobile-menu" class="mobile-menu fixed top-0 right-0 w-80 h-full bg-navy-900 shadow-2xl z-50 p-8 md:hidden">
+            <button id="close-menu" class="absolute top-6 right-6 text-gray-400 hover:text-white">
+                <i class="fas fa-times text-2xl"></i>
+            </button>
+            <div class="mt-16 space-y-6">
+                <a href="#about" class="block text-lg text-gray-300 hover:text-gold-400 transition-colors">About</a>
+                <a href="#services" class="block text-lg text-gray-300 hover:text-gold-400 transition-colors">Services</a>
+                <a href="#booking" class="block text-lg text-gray-300 hover:text-gold-400 transition-colors">Book Consultation</a>
+                <a href="#booking" class="block text-lg text-gray-300 hover:text-gold-400 transition-colors">Free Audit</a>
+                <a href="#contact" class="block btn-primary px-6 py-3 rounded-full text-navy-900 font-semibold text-center mt-8">Get Started</a>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero-bg min-h-screen flex items-center relative pt-20">
+        <!-- Animated Particles -->
+        <div class="particle w-2 h-2 top-[20%] left-[10%]" style="animation-delay: 0s;"></div>
+        <div class="particle w-3 h-3 top-[60%] left-[80%]" style="animation-delay: 5s;"></div>
+        <div class="particle w-2 h-2 top-[40%] left-[60%]" style="animation-delay: 10s;"></div>
+        <div class="particle w-4 h-4 top-[80%] left-[20%]" style="animation-delay: 15s;"></div>
+        <div class="particle w-2 h-2 top-[30%] left-[90%]" style="animation-delay: 7s;"></div>
+
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10 w-full">
+            <div class="grid lg:grid-cols-2 gap-12 items-center">
+                <div data-aos="fade-right" data-aos-duration="1000">
+                    <div class="inline-flex items-center px-4 py-2 rounded-full bg-gold-400/10 border border-gold-400/20 mb-6">
+                        <span class="w-2 h-2 bg-gold-400 rounded-full mr-2 animate-pulse"></span>
+                        <span class="text-gold-400 text-sm font-medium">Results-Driven Marketing Agency</span>
+                    </div>
+                    
+                    <h1 class="text-4xl sm:text-5xl lg:text-6xl xl:text-7xl font-bold leading-tight mb-6">
+                        We Help Businesses <br>
+                        <span class="gradient-text">Turn Clicks Into</span><br>
+                        <span class="gradient-text">Paying Customers</span>
+                    </h1>
+                    
+                    <p class="text-lg sm:text-xl text-gray-400 mb-8 max-w-xl leading-relaxed">
+                        Bigsam Nexus builds powerful digital marketing systems that attract leads, increase sales, and grow your brand online.
+                    </p>
+                    
+                    <div class="flex flex-col sm:flex-row gap-4">
+                        <a href="#booking" class="btn-primary px-8 py-4 rounded-full text-navy-900 font-bold text-center inline-flex items-center justify-center gap-2 group">
+                            Book a Free Consultation
+                            <i class="fas fa-arrow-right group-hover:translate-x-1 transition-transform"></i>
+                        </a>
+                        <a href="#booking" class="btn-outline px-8 py-4 rounded-full font-bold text-center inline-flex items-center justify-center gap-2">
+                            Get a Free Marketing Audit
+                            <i class="fas fa-chart-line"></i>
+                        </a>
+                    </div>
+                    
+                    <div class="mt-12 flex items-center gap-6 text-sm text-gray-500">
+                        <div class="flex items-center gap-2">
+                            <i class="fas fa-check-circle text-gold-400"></i>
+                            <span>No Contracts</span>
+                        </div>
+                        <div class="flex items-center gap-2">
+                            <i class="fas fa-check-circle text-gold-400"></i>
+                            <span>ROI Guaranteed</span>
+                        </div>
+                        <div class="flex items-center gap-2">
+                            <i class="fas fa-check-circle text-gold-400"></i>
+                            <span>24/7 Support</span>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="hidden lg:block relative" data-aos="fade-left" data-aos-duration="1000" data-aos-delay="300">
+                    <div class="relative">
+                        <!-- Abstract Visual -->
+                        <div class="w-full h-[500px] relative">
+                            <div class="absolute inset-0 bg-gradient-to-br from-gold-400/20 to-transparent rounded-3xl transform rotate-3"></div>
+                            <div class="absolute inset-0 bg-gradient-to-tl from-navy-800 to-navy-900 rounded-3xl border border-gold-400/20 p-8 flex flex-col justify-center items-center">
+                                <div class="grid grid-cols-2 gap-4 w-full max-w-sm">
+                                    <div class="bg-navy-800/50 p-4 rounded-xl border border-gold-400/10 text-center">
+                                        <i class="fas fa-ad text-3xl text-gold-400 mb-2"></i>
+                                        <div class="text-2xl font-bold text-white">2-5x</div>
+                                        <div class="text-xs text-gray-400">ROI Campaigns</div>
+                                    </div>
+                                    <div class="bg-navy-800/50 p-4 rounded-xl border border-gold-400/10 text-center">
+                                        <i class="fas fa-users text-3xl text-gold-400 mb-2"></i>
+                                        <div class="text-2xl font-bold text-white">+100%</div>
+                                        <div class="text-xs text-gray-400">Lead Growth</div>
+                                    </div>
+                                    <div class="bg-navy-800/50 p-4 rounded-xl border border-gold-400/10 text-center">
+                                        <i class="fas fa-funnel-dollar text-3xl text-gold-400 mb-2"></i>
+                                        <div class="text-2xl font-bold text-white">20+</div>
+                                        <div class="text-xs text-gray-400">Funnels Built</div>
+                                    </div>
+                                    <div class="bg-navy-800/50 p-4 rounded-xl border border-gold-400/10 text-center">
+                                        <i class="fas fa-rocket text-3xl text-gold-400 mb-2"></i>
+                                        <div class="text-2xl font-bold text-white">98%</div>
+                                        <div class="text-xs text-gray-400">Client Retention</div>
+                                    </div>
+                                </div>
+                                <div class="mt-6 w-full max-w-sm bg-gold-400/10 rounded-xl p-4 border border-gold-400/20">
+                                    <div class="flex items-center justify-between mb-2">
+                                        <span class="text-sm text-gray-300">Campaign Performance</span>
+                                        <span class="text-gold-400 font-bold">+147%</span>
+                                    </div>
+                                    <div class="w-full bg-navy-900 rounded-full h-2">
+                                        <div class="bg-gradient-to-r from-gold-400 to-gold-600 h-2 rounded-full" style="width: 85%"></div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+        
+        <!-- Scroll Indicator -->
+        <div class="absolute bottom-8 left-1/2 transform -translate-x-1/2 animate-bounce">
+            <i class="fas fa-chevron-down text-gold-400 text-xl"></i>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="py-24 bg-navy-900 relative">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid lg:grid-cols-2 gap-16 items-center">
+                <div data-aos="fade-right">
+                    <div class="inline-block px-4 py-1 rounded-full bg-gold-400/10 text-gold-400 text-sm font-semibold mb-4 border border-gold-400/20">
+                        About Bigsam Nexus
+                    </div>
+                    <h2 class="text-3xl sm:text-4xl lg:text-5xl font-bold mb-6 leading-tight">
+                        Results-Driven Marketing <br>
+                        <span class="gradient-text">Built for Scale</span>
+                    </h2>
+                    <p class="text-gray-400 text-lg leading-relaxed mb-6">
+                        Bisam Nexus is a results-driven digital marketing agency focused on helping businesses scale through strategic advertising, funnel building, and lead generation systems.
+                    </p>
+                    <p class="text-gray-400 leading-relaxed mb-8">
+                        We don't just run ads, we build complete marketing ecosystems that turn strangers into customers, and customers into repeat buyers. Our data-driven approach ensures every dollar spent delivers measurable returns.
+                    </p>
+                    
+                    <div class="grid sm:grid-cols-3 gap-6">
+                        <div class="text-center sm:text-left">
+                            <div class="w-12 h-12 bg-gold-400/10 rounded-xl flex items-center justify-center mb-3 border border-gold-400/20">
+                                <i class="fas fa-bullseye text-gold-400 text-xl"></i>
+                            </div>
+                            <h3 class="font-bold text-white mb-1">ROI-Focused</h3>
+                            <p class="text-sm text-gray-500">Every campaign optimized for maximum return</p>
+                        </div>
+                        <div class="text-center sm:text-left">
+                            <div class="w-12 h-12 bg-gold-400/10 rounded-xl flex items-center justify-center mb-3 border border-gold-400/20">
+                                <i class="fas fa-chart-bar text-gold-400 text-xl"></i>
+                            </div>
+                            <h3 class="font-bold text-white mb-1">Data-Driven</h3>
+                            <p class="text-sm text-gray-500">Decisions backed by real-time analytics</p>
+                        </div>
+                        <div class="text-center sm:text-left">
+                            <div class="w-12 h-12 bg-gold-400/10 rounded-xl flex items-center justify-center mb-3 border border-gold-400/20">
+                                <i class="fas fa-handshake text-gold-400 text-xl"></i>
+                            </div>
+                            <h3 class="font-bold text-white mb-1">SMB Specialists</h3>
+                            <p class="text-sm text-gray-500">Tailored solutions for growing businesses</p>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="relative" data-aos="fade-left" data-aos-delay="200">
+                    <div class="relative rounded-2xl overflow-hidden border border-gold-400/20">
+                        <div class="absolute inset-0 bg-gradient-to-tr from-gold-400/20 to-transparent opacity-50"></div>
+                        <div class="bg-navy-800 p-8 sm:p-12">
+                            <div class="space-y-6">
+                                <div class="flex items-start gap-4">
+                                    <div class="w-10 h-10 rounded-full bg-gold-400/20 flex items-center justify-center flex-shrink-0 mt-1">
+                                        <i class="fas fa-quote-left text-gold-400 text-sm"></i>
+                                    </div>
+                                    <div>
+                                        <p class="text-gray-300 italic text-lg leading-relaxed">
+                                            "Bigsam Nexus transformed our online presence completely. Within 90 days, we saw a 340% increase in qualified leads and our cost per acquisition dropped by 60%."
+                                        </p>
+                                        <div class="mt-4 flex items-center gap-3">
+                                            <div class="w-10 h-10 bg-gradient-to-br from-gold-400 to-gold-600 rounded-full flex items-center justify-center text-navy-900 font-bold">
+                                                JM
+                                            </div>
+                                            <div>
+                                                <div class="font-semibold text-white">James Mitchell</div>
+                                                <div class="text-sm text-gray-500">CEO, TechStart Solutions</div>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <!-- Floating Badge -->
+                    <div class="absolute -bottom-6 -left-6 bg-gold-400 text-navy-900 px-6 py-3 rounded-xl font-bold shadow-xl border-2 border-navy-900">
+                        <i class="fas fa-star mr-2"></i>
+                        4.9/5 Client Rating
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Services Section -->
+    <section id="services" class="py-24 bg-navy-950 relative">
+        <div class="absolute inset-0 bg-[radial-gradient(ellipse_at_center,_var(--tw-gradient-stops))] from-gold-400/5 via-transparent to-transparent"></div>
+        
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
+            <div class="text-center max-w-3xl mx-auto mb-16" data-aos="fade-up">
+                <div class="inline-block px-4 py-1 rounded-full bg-gold-400/10 text-gold-400 text-sm font-semibold mb-4 border border-gold-400/20">
+                    Our Services
+                </div>
+                <h2 class="text-3xl sm:text-4xl lg:text-5xl font-bold mb-6">
+                    Premium Marketing <span class="gradient-text">Solutions</span>
+                </h2>
+                <p class="text-gray-400 text-lg">
+                    Comprehensive digital marketing services designed to attract, convert, and retain your ideal customers.
+                </p>
+            </div>
+
+            <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-6">
+                <!-- Service 1 -->
+                <div class="service-card bg-navy-900/50 rounded-2xl p-8" data-aos="fade-up" data-aos-delay="0">
+                    <div class="icon-wrapper w-14 h-14 bg-navy-800 rounded-xl flex items-center justify-center mb-6 transition-all duration-300 border border-gold-400/20">
+                        <i class="fab fa-facebook text-2xl text-gold-400"></i>
+                    </div>
+                    <h3 class="text-xl font-bold mb-3 text-white">Facebook & Instagram Ads</h3>
+                    <p class="text-gray-400 leading-relaxed mb-4">
+                        Precision-targeted social campaigns that reach your ideal audience, drive engagement, and convert scrollers into buyers with compelling creative and strategic retargeting.
+                    </p>
+                    <a href="#booking" class="text-gold-400 font-semibold text-sm inline-flex items-center gap-2 group hover:gap-3 transition-all">
+                        Book This Service <i class="fas fa-arrow-right text-xs"></i>
+                    </a>
+                </div>
+
+                <!-- Service 2 -->
+                <div class="service-card bg-navy-900/50 rounded-2xl p-8" data-aos="fade-up" data-aos-delay="100">
+                    <div class="icon-wrapper w-14 h-14 bg-navy-800 rounded-xl flex items-center justify-center mb-6 transition-all duration-300 border border-gold-400/20">
+                        <i class="fab fa-google text-2xl text-gold-400"></i>
+                    </div>
+                    <h3 class="text-xl font-bold mb-3 text-white">Google Ads Campaigns</h3>
+                    <p class="text-gray-400 leading-relaxed mb-4">
+                        High-intent search and display advertising that captures customers actively looking for your solutions. Maximize visibility at every stage of the buying journey.
+                    </p>
+                    <a href="#booking" class="text-gold-400 font-semibold text-sm inline-flex items-center gap-2 group hover:gap-3 transition-all">
+                        Book This Service <i class="fas fa-arrow-right text-xs"></i>
+                    </a>
+                </div>
+
+                <!-- Service 3 -->
+                <div class="service-card bg-navy-900/50 rounded-2xl p-8" data-aos="fade-up" data-aos-delay="200">
+                    <div class="icon-wrapper w-14 h-14 bg-navy-800 rounded-xl flex items-center justify-center mb-6 transition-all duration-300 border border-gold-400/20">
+                        <i class="fas fa-magnet text-2xl text-gold-400"></i>
+                    </div>
+                    <h3 class="text-xl font-bold mb-3 text-white">Lead Generation Systems</h3>
+                    <p class="text-gray-400 leading-relaxed mb-4">
+                        Automated lead capture and nurturing systems that consistently fill your pipeline with qualified prospects ready to buy, using advanced targeting and follow-up sequences.
+                    </p>
+                    <a href="#booking" class="text-gold-400 font-semibold text-sm inline-flex items-center gap-2 group hover:gap-3 transition-all">
+                        Book This Service <i class="fas fa-arrow-right text-xs"></i>
+                    </a>
+                </div>
+
+                <!-- Service 4 -->
+                <div class="service-card bg-navy-900/50 rounded-2xl p-8" data-aos="fade-up" data-aos-delay="300">
+                    <div class="icon-wrapper w-14 h-14 bg-navy-800 rounded-xl flex items-center justify-center mb-6 transition-all duration-300 border border-gold-400/20">
+                        <i class="fas fa-filter text-2xl text-gold-400"></i>
+                    </div>
+                    <h3 class="text-xl font-bold mb-3 text-white">Funnel & Landing Page Optimization</h3>
+                    <p class="text-gray-400 leading-relaxed mb-4">
+                        High-converting sales funnels and landing pages engineered to turn visitors into leads and leads into customers through persuasive copy and UX optimization.
+                    </p>
+                    <a href="#booking" class="text-gold-400 font-semibold text-sm inline-flex items-center gap-2 group hover:gap-3 transition-all">
+                        Book This Service <i class="fas fa-arrow-right text-xs"></i>
+                    </a>
+                </div>
+
+                <!-- Service 5 -->
+                <div class="service-card bg-navy-900/50 rounded-2xl p-8" data-aos="fade-up" data-aos-delay="400">
+                    <div class="icon-wrapper w-14 h-14 bg-navy-800 rounded-xl flex items-center justify-center mb-6 transition-all duration-300 border border-gold-400/20">
+                        <i class="fas fa-envelope-open-text text-2xl text-gold-400"></i>
+                    </div>
+                    <h3 class="text-xl font-bold mb-3 text-white">Email Marketing Automation</h3>
+                    <p class="text-gray-400 leading-relaxed mb-4">
+                        Sophisticated email sequences that nurture leads from first touch to final sale. Personalized messaging that builds relationships and drives repeat purchases on autopilot.
+                    </p>
+                    <a href="#booking" class="text-gold-400 font-semibold text-sm inline-flex items-center gap-2 group hover:gap-3 transition-all">
+                        Book This Service <i class="fas fa-arrow-right text-xs"></i>
+                    </a>
+                </div>
+
+                <!-- Service 6 -->
+                <div class="service-card bg-navy-900/50 rounded-2xl p-8" data-aos="fade-up" data-aos-delay="500">
+                    <div class="icon-wrapper w-14 h-14 bg-navy-800 rounded-xl flex items-center justify-center mb-6 transition-all duration-300 border border-gold-400/20">
+                        <i class="fas fa-chart-line text-2xl text-gold-400"></i>
+                    </div>
+                    <h3 class="text-xl font-bold mb-3 text-white">Brand Growth Strategy</h3>
+                    <p class="text-gray-400 leading-relaxed mb-4">
+                        Comprehensive brand positioning and growth roadmaps that align your marketing efforts with business objectives, ensuring sustainable long-term success and market dominance.
+                    </p>
+                    <a href="#booking" class="text-gold-400 font-semibold text-sm inline-flex items-center gap-2 group hover:gap-3 transition-all">
+                        Book This Service <i class="fas fa-arrow-right text-xs"></i>
+                    </a>
+                </div>
+                <!-- Service 7 -->
+                <div class="service-card bg-navy-900/50 rounded-2xl p-8" data-aos="fade-up" data-aos-delay="500">
+                    <div class="icon-wrapper w-14 h-14 bg-navy-800 rounded-xl flex items-center justify-center mb-6 transition-all duration-300 border border-gold-400/20">
+                        <i class="fas fa-palette text-2xl text-gold-400"></i>
+                    </div>
+                    <h3 class="text-xl font-bold mb-3 text-white">Graphic Design</h3>
+                    <p class="text-gray-400 leading-relaxed mb-4">
+                        We create visually striking graphics for your brand, from social media creatives and ads to brochures, presentations, and marketing materials that communicate clearly and convert better.
+                    </p>
+                    <a href="#booking" class="text-gold-400 font-semibold text-sm inline-flex items-center gap-2 group hover:gap-3 transition-all">
+                        Book This Service <i class="fas fa-arrow-right text-xs"></i>
+                    </a>
+                </div>
+                <!-- Service 8 -->
+                <div class="service-card bg-navy-900/50 rounded-2xl p-8" data-aos="fade-up" data-aos-delay="500">
+                    <div class="icon-wrapper w-14 h-14 bg-navy-800 rounded-xl flex items-center justify-center mb-6 transition-all duration-300 border border-gold-400/20">
+                        <i class="fas fa-book-open text-2xl text-gold-400"></i>
+                    </div>
+                    <h3 class="text-xl font-bold mb-3 text-white">Publishing</h3>
+                    <p class="text-gray-400 leading-relaxed mb-4">
+                        We help authors and brands publish polished books, ebooks, and digital content with professional formatting, cover design, and a launch-ready presentation.
+                    </p>
+                    <a href="#booking" class="text-gold-400 font-semibold text-sm inline-flex items-center gap-2 group hover:gap-3 transition-all">
+                        Book This Service <i class="fas fa-arrow-right text-xs"></i>
+                    </a>
+                </div>
+                <!-- Service 9 -->
+                <div class="service-card bg-navy-900/50 rounded-2xl p-8" data-aos="fade-up" data-aos-delay="500">
+                    <div class="icon-wrapper w-14 h-14 bg-navy-800 rounded-xl flex items-center justify-center mb-6 transition-all duration-300 border border-gold-400/20">
+                        <i class="fas fa-book-open text-2xl text-gold-400"></i>
+                    </div>
+                    <h3 class="text-xl font-bold mb-3 text-white">Web Development</h3>
+                    <p class="text-gray-400 leading-relaxed mb-4">
+                        We build responsive, high-performance websites and web applications that deliver exceptional user experiences and drive business results.
+                    </p>
+                    <a href="#booking" class="text-gold-400 font-semibold text-sm inline-flex items-center gap-2 group hover:gap-3 transition-all">
+                        Book This Service <i class="fas fa-arrow-right text-xs"></i>
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Booking Section -->
+    <section id="booking" class="py-24 bg-navy-900 relative overflow-hidden">
+        <div class="absolute inset-0 bg-[radial-gradient(circle_at_top_right,_var(--tw-gradient-stops))] from-gold-400/10 via-transparent to-transparent"></div>
+        
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
+            <div class="grid lg:grid-cols-2 gap-12 items-start">
+                <!-- Left Content -->
+                <div data-aos="fade-right">
+                    <div class="inline-block px-4 py-1 rounded-full bg-gold-400/10 text-gold-400 text-sm font-semibold mb-4 border border-gold-400/20">
+                        Strategy Session
+                    </div>
+                    <h2 class="text-3xl sm:text-4xl lg:text-5xl font-bold mb-6 leading-tight">
+                        Book a Free <br>
+                        <span class="gradient-text">Strategy Consultation</span>
+                    </h2>
+                    <p class="text-gray-400 text-lg mb-8 leading-relaxed">
+                        Let's analyze your business and show you how to generate more leads and sales using proven digital marketing systems. No obligation, just actionable insights.
+                    </p>
+                    
+                    <div class="space-y-4 mb-8">
+                        <div class="flex items-center gap-4">
+                            <div class="w-10 h-10 rounded-full bg-gold-400/10 flex items-center justify-center border border-gold-400/20">
+                                <i class="fas fa-clock text-gold-400"></i>
+                            </div>
+                            <div>
+                                <div class="font-semibold text-white">30-Minute Call</div>
+                                <div class="text-sm text-gray-500">Focused, high-value session</div>
+                            </div>
+                        </div>
+                        <div class="flex items-center gap-4">
+                            <div class="w-10 h-10 rounded-full bg-gold-400/10 flex items-center justify-center border border-gold-400/20">
+                                <i class="fas fa-video text-gold-400"></i>
+                            </div>
+                            <div>
+                                <div class="font-semibold text-white">Zoom or Google Meet</div>
+                                <div class="text-sm text-gray-500">Your preference</div>
+                            </div>
+                        </div>
+                        <div class="flex items-center gap-4">
+                            <div class="w-10 h-10 rounded-full bg-gold-400/10 flex items-center justify-center border border-gold-400/20">
+                                <i class="fas fa-file-alt text-gold-400"></i>
+                            </div>
+                            <div>
+                                <div class="font-semibold text-white">Custom Growth Plan</div>
+                                <div class="text-sm text-gray-500">Delivered after the call</div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="bg-navy-950/50 p-6 rounded-xl border border-gold-400/10">
+                        <div class="flex items-center gap-3 mb-2">
+                            <i class="fas fa-shield-alt text-gold-400"></i>
+                            <span class="font-semibold text-white">100% Confidential</span>
+                        </div>
+                        <p class="text-sm text-gray-500">Your business information is secure and never shared with third parties.</p>
+                    </div>
+                </div>
+
+                <!-- Booking Form -->
+                <div class="booking-form-card" data-aos="fade-left" data-aos-delay="200">
+                    <div class="booking-brand">BigSam Nexus</div>
+                    <h3 class="booking-form-title">Book Your Free Strategy Consultation</h3>
+                    <p class="booking-form-intro">
+                        Schedule a free 30-minute consultation to discuss your business,
+                        online visibility and opportunities to grow through SEO and digital marketing.
+                    </p>
+
+                    <form id="bookingForm" class="consultation-form">
+                        <div class="consultation-form-grid">
+                            <div class="consultation-field">
+                                <label for="fullName">Full name *</label>
+                                <input type="text" id="fullName" name="fullName" autocomplete="name" required>
+                            </div>
+                            <div class="consultation-field">
+                                <label for="email">Email address *</label>
+                                <input type="email" id="email" name="email" autocomplete="email" required>
+                            </div>
+                            <div class="consultation-field">
+                                <label for="businessName">Business name *</label>
+                                <input type="text" id="businessName" name="businessName" autocomplete="organization" required>
+                            </div>
+                            <div class="consultation-field">
+                                <label for="phone">Phone / WhatsApp *</label>
+                                <input type="tel" id="phone" name="phone" autocomplete="tel" required>
+                            </div>
+                            <div class="consultation-field">
+                                <label for="businessType">Business type *</label>
+                                <select id="businessType" name="businessType" required>
+                                    <option value="">Select business type</option>
+                                    <option value="Restaurant">Restaurant</option>
+                                    <option value="Hotel">Hotel</option>
+                                    <option value="Plumbing or HVAC">Plumbing or HVAC</option>
+                                    <option value="Cleaning service">Cleaning service</option>
+                                    <option value="Healthcare">Healthcare</option>
+                                    <option value="Real estate">Real estate</option>
+                                    <option value="E-commerce">E-commerce</option>
+                                    <option value="Other">Other</option>
+                                </select>
+                            </div>
+                            <div class="consultation-field">
+                                <label for="website">Website (if available)</label>
+                                <input type="url" id="website" name="website" placeholder="https://example.com">
+                            </div>
+                            <div class="consultation-field">
+                                <label for="bookingDate">Preferred date *</label>
+                                <input type="date" id="bookingDate" name="bookingDate" required>
+                            </div>
+                            <div class="consultation-field">
+                                <label for="bookingTime">Preferred time *</label>
+                                <select id="bookingTime" name="bookingTime" required>
+                                    <option value="">Choose a time</option>
+                                    <option value="09:00 AM">09:00 AM</option>
+                                    <option value="10:00 AM">10:00 AM</option>
+                                    <option value="11:00 AM">11:00 AM</option>
+                                    <option value="12:00 PM">12:00 PM</option>
+                                    <option value="01:00 PM">01:00 PM</option>
+                                    <option value="02:00 PM">02:00 PM</option>
+                                    <option value="03:00 PM">03:00 PM</option>
+                                    <option value="04:00 PM">04:00 PM</option>
+                                </select>
+                            </div>
+                            <div class="consultation-field consultation-field-full">
+                                <label for="message">What would you like help with?</label>
+                                <textarea id="message" name="message" placeholder="Tell us briefly about your business and what you want to improve."></textarea>
+                            </div>
+                        </div>
+
+                        <label class="consultation-consent">
+                            <input type="checkbox" name="consent" required>
+                            <span>I agree to be contacted by BigSam Nexus about this consultation request.</span>
+                        </label>
+
+                        <button type="submit" id="submitButton" class="consultation-submit">
+                            Request My Free Consultation
+                        </button>
+                        <div id="formMessage" class="consultation-message" role="status" aria-live="polite"></div>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Lead Generation / Audit Section -->
+    <section id="audit" class="py-24 bg-navy-950 relative">
+        <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-12" data-aos="fade-up">
+                <div class="inline-block px-4 py-1 rounded-full bg-gold-400/10 text-gold-400 text-sm font-semibold mb-4 border border-gold-400/20">
+                    Free Value
+                </div>
+                <h2 class="text-3xl sm:text-4xl lg:text-5xl font-bold mb-6">
+                    Get a Free <span class="gradient-text">Marketing Audit</span>
+                </h2>
+                <p class="text-gray-400 text-lg max-w-2xl mx-auto">
+                    Use the form above to request your consultation and audit in one step, and we’ll follow up with the best next steps for your business.
+                </p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Social Proof / Metrics Section -->
+    <section class="py-24 bg-navy-900 relative overflow-hidden">
+        <div class="absolute inset-0 bg-[radial-gradient(ellipse_at_bottom,_var(--tw-gradient-stops))] from-gold-400/5 via-transparent to-transparent"></div>
+        
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
+            <div class="text-center mb-16" data-aos="fade-up">
+                <h2 class="text-3xl sm:text-4xl font-bold mb-4">
+                    Results-Driven Marketing <span class="gradient-text">Trusted by Businesses</span>
+                </h2>
+                <p class="text-gray-400 text-lg">Real numbers from real campaigns.</p>
+            </div>
+
+            <!-- Metrics -->
+            <div class="grid grid-cols-2 lg:grid-cols-4 gap-6 mb-16">
+                <div class="bg-navy-950/50 rounded-2xl p-8 text-center border border-gold-400/10" data-aos="fade-up" data-aos-delay="0">
+                    <div class="metric-value text-4xl sm:text-5xl font-bold mb-2">+300%</div>
+                    <div class="text-gray-400 font-medium">Lead Growth</div>
+                    <div class="text-sm text-gray-600 mt-1">Average client increase</div>
+                </div>
+                <div class="bg-navy-950/50 rounded-2xl p-8 text-center border border-gold-400/10" data-aos="fade-up" data-aos-delay="100">
+                    <div class="metric-value text-4xl sm:text-5xl font-bold mb-2">2-5x</div>
+                    <div class="text-gray-400 font-medium">ROI Campaigns</div>
+                    <div class="text-sm text-gray-600 mt-1">Return on ad spend</div>
+                </div>
+                <div class="bg-navy-950/50 rounded-2xl p-8 text-center border border-gold-400/10" data-aos="fade-up" data-aos-delay="200">
+                    <div class="metric-value text-4xl sm:text-5xl font-bold mb-2">250+</div>
+                    <div class="text-gray-400 font-medium">Funnels Built</div>
+                    <div class="text-sm text-gray-600 mt-1">High-converting systems</div>
+                </div>
+                <div class="bg-navy-950/50 rounded-2xl p-8 text-center border border-gold-400/10" data-aos="fade-up" data-aos-delay="300">
+                    <div class="metric-value text-4xl sm:text-5xl font-bold mb-2">98%</div>
+                    <div class="text-gray-400 font-medium">Client Retention</div>
+                    <div class="text-sm text-gray-600 mt-1">Satisfaction rate</div>
+                </div>
+            </div>
+
+            <!-- Testimonials -->
+            <div class="grid md:grid-cols-3 gap-6">
+                <div class="testimonial-card rounded-2xl p-8" data-aos="fade-up" data-aos-delay="0">
+                    <div class="flex items-center gap-1 mb-4">
+                        <i class="fas fa-star text-gold-400"></i>
+                        <i class="fas fa-star text-gold-400"></i>
+                        <i class="fas fa-star text-gold-400"></i>
+                        <i class="fas fa-star text-gold-400"></i>
+                        <i class="fas fa-star text-gold-400"></i>
+                    </div>
+                    <p class="text-gray-300 mb-6 leading-relaxed">
+                        "Bigsam Nexus completely transformed our lead generation. We went from 20 leads per month to over 200 in just 60 days. Their funnel strategy is incredible."
+                    </p>
+                    <div class="flex items-center gap-3">
+                        <div class="w-12 h-12 bg-gradient-to-br from-gold-400 to-gold-600 rounded-full flex items-center justify-center text-navy-900 font-bold text-lg">
+                            SR
+                        </div>
+                        <div>
+                            <div class="font-semibold text-white">Sarah Rodriguez</div>
+                            <div class="text-sm text-gray-500">Founder, Bloom Boutique</div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="testimonial-card rounded-2xl p-8" data-aos="fade-up" data-aos-delay="100">
+                    <div class="flex items-center gap-1 mb-4">
+                        <i class="fas fa-star text-gold-400"></i>
+                        <i class="fas fa-star text-gold-400"></i>
+                        <i class="fas fa-star text-gold-400"></i>
+                        <i class="fas fa-star text-gold-400"></i>
+                        <i class="fas fa-star text-gold-400"></i>
+                    </div>
+                    <p class="text-gray-300 mb-6 leading-relaxed">
+                        "The ROI we've seen from our Google Ads campaigns has been phenomenal. Bigsam Nexus's team truly understands how to optimize for conversions, not just clicks."
+                    </p>
+                    <div class="flex items-center gap-3">
+                        <div class="w-12 h-12 bg-gradient-to-br from-gold-400 to-gold-600 rounded-full flex items-center justify-center text-navy-900 font-bold text-lg">
+                            MK
+                        </div>
+                        <div>
+                            <div class="font-semibold text-white">Michael Kim</div>
+                            <div class="text-sm text-gray-500">CEO, Apex Consulting</div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="testimonial-card rounded-2xl p-8" data-aos="fade-up" data-aos-delay="200">
+                    <div class="flex items-center gap-1 mb-4">
+                        <i class="fas fa-star text-gold-400"></i>
+                        <i class="fas fa-star text-gold-400"></i>
+                        <i class="fas fa-star text-gold-400"></i>
+                        <i class="fas fa-star text-gold-400"></i>
+                        <i class="fas fa-star text-gold-400"></i>
+                    </div>
+                    <p class="text-gray-300 mb-6 leading-relaxed">
+                        "Professional, responsive, and most importantly, they deliver results. Our email automation now generates 40% of our monthly revenue on autopilot."
+                    </p>
+                    <div class="flex items-center gap-3">
+                        <div class="w-12 h-12 bg-gradient-to-br from-gold-400 to-gold-600 rounded-full flex items-center justify-center text-navy-900 font-bold text-lg">
+                            EP
+                        </div>
+                        <div>
+                            <div class="font-semibold text-white">Emily Parker</div>
+                            <div class="text-sm text-gray-500">Director, FitLife Coaching</div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA Footer -->
+    <section id="contact" class="py-24 bg-gradient-to-b from-navy-900 to-navy-950 relative">
+        <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
+            <h2 class="text-3xl sm:text-4xl lg:text-5xl font-bold mb-6" data-aos="fade-up">
+                Ready to <span class="gradient-text">Scale Your Business?</span>
+            </h2>
+            <p class="text-gray-400 text-lg mb-10 max-w-2xl mx-auto" data-aos="fade-up" data-aos-delay="100">
+                Book your free strategy consultation today and discover how Bigsam Nexus can transform your marketing into a predictable growth engine.
+            </p>
+            
+            <div class="flex flex-col sm:flex-row gap-4 justify-center mb-12" data-aos="fade-up" data-aos-delay="200">
+                <a href="#booking" class="btn-primary px-8 py-4 rounded-full text-navy-900 font-bold text-lg inline-flex items-center justify-center gap-2">
+                    Book a Free Consultation
+                    <i class="fas fa-calendar-check"></i>
+                </a>
+                <a href="https://wa.me/2348141886591" target="_blank" class="btn-outline px-8 py-4 rounded-full font-bold text-lg inline-flex items-center justify-center gap-2">
+                    <i class="fab fa-whatsapp text-xl"></i>
+                    Chat on WhatsApp
+                </a>
+            </div>
+
+            <div class="flex flex-col sm:flex-row items-center justify-center gap-8 text-gray-400" data-aos="fade-up" data-aos-delay="300">
+                <a href="mailto:bigsamnexus1313@gmail.com" class="flex items-center gap-2 hover:text-gold-400 transition-colors">
+                    <i class="fas fa-envelope"></i>
+                    bigsamnexus1313@gmail.com
+                </a>
+                <span class="hidden sm:block w-1 h-1 bg-gray-600 rounded-full"></span>
+                <a href="tel:+2348141886591" class="flex items-center gap-2 hover:text-gold-400 transition-colors">
+                    <i class="fas fa-phone"></i>
+                    +234 814 188 6591
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-navy-950 border-t border-gold-400/10 py-12">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex flex-col md:flex-row justify-between items-center gap-6">
+                <div class="flex items-center space-x-2">
+                    <img src="assets/logo.webp" alt="BigSam Nexus" class="h-14 w-14 rounded-lg object-contain transition-transform group-hover:scale-105">
+                    <span class="text-xl font-bold">Bigsam<span class="text-gold-400">Nexus</span></span>
+                </div>
+                
+                <div class="flex gap-6 text-sm text-gray-500">
+                    <a href="#" class="hover:text-gold-400 transition-colors">Privacy Policy</a>
+                    <a href="#" class="hover:text-gold-400 transition-colors">Terms of Service</a>
+                    <a href="#" class="hover:text-gold-400 transition-colors">Cookie Policy</a>
+                </div>
+                
+                <div class="flex gap-4">
+                    <a href="https://www.facebook.com/profile.php?id=61580780761742" target="_blank" class="w-10 h-10 rounded-full bg-navy-900 flex items-center justify-center text-gray-400 hover:text-gold-400 hover:bg-navy-800 transition-all border border-gold-400/10">
+                        <i class="fab fa-facebook-f"></i>
+                    </a>
+                    <a href="https://www.instagram.com/bigsamnexus" target="_blank" class="w-10 h-10 rounded-full bg-navy-900 flex items-center justify-center text-gray-400 hover:text-gold-400 hover:bg-navy-800 transition-all border border-gold-400/10">
+                        <i class="fab fa-instagram"></i>
+                    </a>
+                    <a href="https://www.linkedin.com/in/adedeji-samuel-olawale-748832411" target="_blank" class="w-10 h-10 rounded-full bg-navy-900 flex items-center justify-center text-gray-400 hover:text-gold-400 hover:bg-navy-800 transition-all border border-gold-400/10">
+                        <i class="fab fa-linkedin-in"></i>
+                    </a>
+                    <a href="https://x.com/bigsamnexus13" target="_blank" class="w-10 h-10 rounded-full bg-navy-900 flex items-center justify-center text-gray-400 hover:text-gold-400 hover:bg-navy-800 transition-all border border-gold-400/10">
+                        <i class="fab fa-twitter"></i>
+                    </a>
+                    <a href="https://www.tiktok.com/@bigsamnexus" target="_blank" class="w-10 h-10 rounded-full bg-navy-900 flex items-center justify-center text-gray-400 hover:text-gold-400 hover:bg-navy-800 transition-all border border-gold-400/10">
+                        <i class="fab fa-tiktok"></i>
+                    </a>
+                </div>
+            </div>
+            
+            <div class="mt-8 pt-8 border-t border-gold-400/10 text-center text-sm text-gray-600">
+                <p>BigsamNexus © 2026 All Rights Reserved. Designed for results.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- WhatsApp Float Button -->
+    <a href="https://wa.me/2348141886591" target="_blank" class="whatsapp-float w-14 h-14 bg-green-500 rounded-full flex items-center justify-center text-white shadow-2xl hover:scale-110 transition-transform border-4 border-navy-950">
+        <i class="fab fa-whatsapp text-2xl"></i>
+    </a>
+
+    <!-- JavaScript -->
+    <script type="text/javascript" src="https://cdn.jsdelivr.net/npm/@emailjs/browser@4/dist/email.min.js"></script>
+    <script src="assets/js/script.js"></script>
+</body>
+</html>
